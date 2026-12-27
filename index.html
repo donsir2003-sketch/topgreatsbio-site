@@ -4,7 +4,25 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>統芳生物科技股份有限公司 TOP GREATS BIOTECH CO.,LTD｜東方養生之道，現代生技之萃</title>
-  <meta name="description" content="統芳生物科技股份有限公司承襲自 1908 年五代傳承本草與醱酵工藝，提供典藏禮盒、古法酵素、機能保健產品與專業 OEM／ODM／OPM 一站式代工及八大劑型生產線服務。" />
+  <meta name="description" content="統芳生物科技股份有限公司承襲自 1908 年五代傳承本草與醱酵工藝，專注典藏禮盒、古法陶甕酵素、機能保健產品與專業 OEM／ODM／OPM 一站式代工及八大劑型生產線服務。" />
+  <link rel="canonical" href="https://donsir2003-sketch.github.io/topgreatsbio-site/" />
+  <!-- 瀏覽器分頁圖示（使用原檔 LOGO） -->
+  <link rel="icon" type="image/png" href="assets/topgreats_logo_original.png" />
+  <link rel="apple-touch-icon" href="assets/topgreats_logo_original.png" />
+  <!-- 社群分享預覽（Open Graph / Twitter Card） -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="統芳生物科技股份有限公司 TOP GREATS BIOTECH CO.,LTD" />
+  <meta property="og:title" content="統芳生物科技股份有限公司｜東方養生之道，現代生技之萃" />
+  <meta property="og:description" content="始於 1908 年五代傳承本草底蘊，結合現代無塵生技製程與古法陶甕熟成工藝，提供專業 OEM／ODM／OPM 一站式代工與八大劑型生產線服務。" />
+  <meta property="og:url" content="https://donsir2003-sketch.github.io/topgreatsbio-site/" />
+  <meta property="og:image" content="https://donsir2003-sketch.github.io/topgreatsbio-site/assets/img/photo1.jpg" />
+  <meta property="og:image:alt" content="統芳生物科技股份有限公司 — 東方養生與現代無塵生技意象" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="統芳生物科技股份有限公司｜東方養生之道，現代生技之萃" />
+  <meta name="twitter:description" content="始於 1908 年五代傳承本草底蘊，提供典藏禮盒、古法酵素、機能保健與 OEM／ODM／OPM 一站式代工服務。" />
+  <meta name="twitter:image" content="https://donsir2003-sketch.github.io/topgreatsbio-site/assets/img/photo1.jpg" />
+  <meta name="theme-color" content="#1F2F8F" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -51,6 +69,7 @@
   <style>
     html, body {
       overflow-x: hidden;
+      max-width: 100%;
       background-color: #FAF7F1;
       color: #1D1E24;
       font-family: "Noto Sans TC", sans-serif;
@@ -59,28 +78,93 @@
       writing-mode: vertical-rl;
       text-orientation: upright;
     }
+    /* 首屏深藍漸層遮罩（文字側高對比 >= 10:1，手機版均勻加深確保清晰可讀） */
+    .hero-scrim {
+      background: linear-gradient(
+        180deg,
+        rgba(9, 16, 58, 0.90) 0%,
+        rgba(16, 26, 86, 0.84) 55%,
+        rgba(12, 20, 69, 0.88) 100%
+      );
+    }
+    @media (min-width: 768px) {
+      .hero-scrim {
+        background: linear-gradient(
+          102deg,
+          rgba(9, 16, 58, 0.94) 0%,
+          rgba(16, 26, 86, 0.88) 42%,
+          rgba(31, 47, 143, 0.64) 70%,
+          rgba(12, 20, 69, 0.38) 100%
+        );
+      }
+    }
+    .hero-title-shadow {
+      text-shadow: 0 2px 20px rgba(6, 11, 40, 0.55);
+    }
+    /* 深藍奢華漸層（含細微香檳金光暈層次） */
+    .bg-navy-gradient {
+      background:
+        radial-gradient(ellipse 70% 55% at 88% 12%, rgba(201, 164, 92, 0.14) 0%, transparent 65%),
+        radial-gradient(ellipse 60% 50% at 10% 90%, rgba(45, 67, 184, 0.28) 0%, transparent 65%),
+        linear-gradient(135deg, #1F2F8F 0%, #142068 52%, #0B1342 100%);
+    }
+    /* 香檳金細線分隔 */
+    .gold-hairline {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(201, 164, 92, 0.78) 50%, transparent 100%);
+    }
+    /* 深藍區塊毛玻璃卡片 */
+    .glass-navy-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(201, 164, 92, 0.42);
+      box-shadow: 0 12px 32px -12px rgba(4, 8, 30, 0.45);
+    }
+    /* 米白區塊高質感卡片 */
+    .luxury-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(201, 164, 92, 0.42);
+      box-shadow: 0 8px 26px -14px rgba(18, 29, 96, 0.14);
+    }
+    /* 洽詢表單浮起卡片 */
+    .inquiry-card {
+      background: rgba(250, 247, 241, 0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(201, 164, 92, 0.65);
+      box-shadow: 0 24px 60px -16px rgba(5, 10, 38, 0.55);
+    }
     /* 節制捲動淡入動畫 */
     .reveal {
       opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(20px);
+      transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1), transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .reveal.is-visible {
       opacity: 1;
       transform: translateY(0);
     }
-    /* 卡片微浮起 */
+    /* 卡片微浮起與金色邊框層次 */
     .card-lift {
-      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.34s ease, border-color 0.34s ease, background-color 0.34s ease;
     }
     .card-lift:hover {
       transform: translateY(-4px);
-      box-shadow: 0 14px 32px -12px rgba(31, 47, 143, 0.14);
-      border-color: rgba(201, 164, 92, 0.85);
+      box-shadow: 0 18px 38px -14px rgba(18, 29, 96, 0.22);
+      border-color: rgba(201, 164, 92, 0.9);
     }
-    /* 深藍漸層 */
-    .bg-navy-gradient {
-      background: linear-gradient(135deg, #1F2F8F 0%, #142068 55%, #0D164B 100%);
+    .glass-navy-card.card-lift:hover {
+      background: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 40px -12px rgba(4, 8, 30, 0.6);
+    }
+    .product-img-zoom {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .card-lift:hover .product-img-zoom {
+      transform: scale(1.03);
     }
     /* 防垃圾隱藏欄位（視覺隱藏但保留 DOM 給爬蟲偵測） */
     .hp-field {
@@ -95,13 +179,21 @@
     }
     /* 無障礙減少動態偏好 */
     @media (prefers-reduced-motion: reduce) {
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
+      html {
+        scroll-behavior: auto !important;
       }
-      .card-lift:hover {
-        transform: none;
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .card-lift,
+      .product-img-zoom {
+        transition: none !important;
+      }
+      .card-lift:hover,
+      .card-lift:hover .product-img-zoom {
+        transform: none !important;
       }
     }
   </style>
@@ -109,94 +201,95 @@
 <body class="bg-ivory text-ink antialiased selection:bg-navy/15 selection:text-navy">
 
   <!-- 1. 固定導覽列 (Sticky Header) -->
-  <header class="sticky top-0 z-50 w-full bg-ivory/90 backdrop-blur-md border-b border-gold/40 shadow-[0_2px_16px_rgba(31,47,143,0.05)]">
-    <div class="max-w-7xl mx-auto px-5 md:px-12 lg:px-16 h-20 flex items-center justify-between gap-4">
+  <header class="sticky top-0 z-50 w-full bg-ivory/95 backdrop-blur-md border-b border-gold/40 shadow-[0_4px_20px_rgba(18,29,96,0.07)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-16 h-[74px] sm:h-20 flex items-center justify-between gap-3">
       <!-- 原檔 LOGO（保留原始比例與色彩，絕不變形改色） -->
-      <a href="#top" class="flex items-center shrink-0 focus:outline-none" aria-label="統芳生物科技股份有限公司首頁">
+      <a href="#top" class="flex items-center shrink-0 focus:outline-none max-w-[54vw] sm:max-w-none" aria-label="統芳生物科技股份有限公司首頁">
         <img
           src="data:image/png;base64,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"
           alt="統芳生物科技股份有限公司 TOP GREATS BIOTECH CO.,LTD"
-          class="h-9 sm:h-11 w-auto object-contain"
+          class="h-8 sm:h-11 w-auto max-w-full object-contain"
         />
       </a>
 
       <!-- 桌機段落錨點 -->
       <nav aria-label="主導覽列" class="hidden lg:flex items-center gap-8">
-        <a href="#about" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors">關於統芳</a>
-        <a href="#certifications" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors">品質認證</a>
-        <a href="#products" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors">產品系列</a>
-        <a href="#services" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors">代工服務</a>
-        <a href="#lines" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors">專業產線</a>
+        <a href="#about" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors py-1">關於統芳</a>
+        <a href="#certifications" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors py-1">品質認證</a>
+        <a href="#products" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors py-1">產品系列</a>
+        <a href="#services" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors py-1">代工服務</a>
+        <a href="#lines" class="text-[15px] font-medium text-ink-muted hover:text-navy transition-colors py-1">專業產線</a>
       </nav>
 
       <!-- 右側按鈕與手機漢堡選單 -->
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
         <a
           href="#inquiry"
-          class="inline-flex items-center justify-center min-h-[44px] px-5 sm:px-6 bg-brandred hover:bg-brandred-hover text-white text-sm font-semibold tracking-wider rounded-md transition-all duration-200 active:scale-95 shadow-sm"
+          class="inline-flex items-center justify-center min-h-[44px] px-4 sm:px-6 bg-brandred hover:bg-brandred-hover text-white text-sm font-semibold tracking-wider rounded-md transition-all duration-200 active:scale-95 shadow-sm whitespace-nowrap"
         >
           立即洽詢
         </a>
         <button
           id="mobile-menu-btn"
           type="button"
-          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md border border-gold/50 text-navy hover:bg-navy/5 transition-colors"
+          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md border border-gold/60 text-navy hover:bg-navy/5 transition-colors"
           aria-label="開啟導覽選單"
           aria-expanded="false"
           aria-controls="mobile-menu"
         >
-          <span class="material-symbols-outlined text-[24px]">menu</span>
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-[24px]">menu</span>
         </button>
       </div>
     </div>
 
     <!-- 手機版展開抽屜選單 -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-ivory/98 backdrop-blur-lg border-t border-gold/30 px-6 py-4 space-y-1 shadow-lg">
-      <a href="#about" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-navy border-b border-gold/20">關於統芳</a>
-      <a href="#certifications" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-navy border-b border-gold/20">品質認證</a>
-      <a href="#products" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-navy border-b border-gold/20">產品系列</a>
-      <a href="#services" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-navy border-b border-gold/20">代工服務</a>
-      <a href="#lines" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-navy border-b border-gold/20">專業產線</a>
-      <a href="#inquiry" class="mobile-nav-link block py-3 text-base font-semibold text-brandred">立即洽詢</a>
+    <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-gold/40 px-6 py-4 space-y-1 shadow-xl">
+      <a href="#about" class="mobile-nav-link flex items-center min-h-[48px] text-base font-medium text-ink hover:text-navy border-b border-gold/25">關於統芳</a>
+      <a href="#certifications" class="mobile-nav-link flex items-center min-h-[48px] text-base font-medium text-ink hover:text-navy border-b border-gold/25">品質認證</a>
+      <a href="#products" class="mobile-nav-link flex items-center min-h-[48px] text-base font-medium text-ink hover:text-navy border-b border-gold/25">產品系列</a>
+      <a href="#services" class="mobile-nav-link flex items-center min-h-[48px] text-base font-medium text-ink hover:text-navy border-b border-gold/25">代工服務</a>
+      <a href="#lines" class="mobile-nav-link flex items-center min-h-[48px] text-base font-medium text-ink hover:text-navy border-b border-gold/25">專業產線</a>
+      <a href="#inquiry" class="mobile-nav-link flex items-center min-h-[48px] text-base font-semibold text-brandred">立即洽詢</a>
     </div>
   </header>
 
   <main id="top">
     <!-- 2. 滿版主視覺 (Full-Bleed Editorial Hero) -->
-    <section class="relative w-full min-h-[82vh] md:min-h-[720px] flex items-center overflow-hidden">
+    <section class="relative w-full min-h-[600px] sm:min-h-[680px] lg:min-h-[740px] max-h-[860px] flex items-center overflow-hidden bg-navy-dark">
       <div
-        class="absolute inset-0 bg-cover bg-center scale-[1.01]"
+        class="absolute inset-0 bg-cover bg-center"
         style="background-image: url('assets/img/photo1.jpg');"
         role="img"
         aria-label="現代無塵生技實驗室與東方本草萃取玻璃器皿意象"
       ></div>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#0F1B5C]/92 via-[#1F2F8F]/78 to-[#1F2F8F]/35"></div>
-      <div class="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-gold/70 to-transparent"></div>
+      <!-- 深藍漸層遮罩（文字側較深，確保對比度 >= 4.5:1） -->
+      <div class="hero-scrim absolute inset-0"></div>
+      <div class="gold-hairline absolute inset-x-0 bottom-0"></div>
 
-      <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-24 md:py-28">
-        <div class="max-w-2xl reveal">
-          <div class="flex items-center gap-4 mb-6">
-            <span class="w-12 h-px bg-gold-light"></span>
-            <p class="text-xs sm:text-sm font-medium tracking-[0.22em] text-gold-light uppercase">
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16 py-20 sm:py-24 md:py-32">
+        <div class="max-w-2xl border-l-2 border-gold/75 pl-5 sm:pl-7 md:pl-8 reveal">
+          <div class="flex items-center gap-3 sm:gap-4 mb-5">
+            <span class="w-8 sm:w-12 h-px bg-gold-light shrink-0"></span>
+            <p class="text-xs sm:text-sm font-semibold tracking-[0.2em] text-[#F3DFA8] uppercase">
               TOP GREATS BIOTECH · SINCE 1908
             </p>
           </div>
-          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[54px] font-semibold text-white leading-[1.28] tracking-wide mb-6">
+          <h1 class="hero-title-shadow font-serif text-[32px] sm:text-5xl lg:text-[56px] font-semibold text-white leading-[1.3] tracking-wide mb-6">
             東方養生之道，<br />現代生技之萃
           </h1>
-          <p class="text-base sm:text-lg text-white/90 leading-[1.85] mb-10 max-w-xl">
+          <p class="hero-title-shadow text-[15px] sm:text-lg text-[#F4F6FC] leading-[1.9] mb-9 sm:mb-10 max-w-xl">
             承襲自 1908 年五代傳承的本草底蘊與古法醱酵工藝，融合現代化無塵生技製程與國際級品質管理，為海內外品牌夥伴提供值得信賴的研發、製造與一站式代工服務。
           </p>
-          <div class="flex flex-wrap items-center gap-4">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5 sm:gap-4">
             <a
               href="#inquiry"
-              class="inline-flex items-center justify-center min-h-[48px] px-8 bg-brandred hover:bg-brandred-hover text-white text-[15px] font-semibold tracking-wider rounded-md transition-all duration-200 active:scale-95 shadow-lg shadow-black/20"
+              class="inline-flex items-center justify-center min-h-[48px] px-8 bg-brandred hover:bg-brandred-hover text-white text-[15px] font-semibold tracking-wider rounded-md transition-all duration-200 active:scale-95 shadow-lg shadow-black/30"
             >
               立即洽詢合作
             </a>
             <a
               href="#about"
-              class="inline-flex items-center justify-center min-h-[48px] px-8 border border-gold-light/70 text-white hover:bg-white/10 text-[15px] font-medium tracking-wider rounded-md transition-colors duration-200"
+              class="inline-flex items-center justify-center min-h-[48px] px-8 border border-[#F3DFA8]/80 bg-navy-dark/40 text-white hover:bg-white/15 text-[15px] font-medium tracking-wider rounded-md transition-colors duration-200"
             >
               探索五代傳承
             </a>
@@ -206,13 +299,16 @@
     </section>
 
     <!-- 3. 關於統芳 (About & 5-Generation Heritage Timeline) -->
-    <section id="about" class="w-full max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+    <section id="about" class="w-full max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16 py-20 sm:py-24 lg:py-32">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         <!-- 左側理念與直排金色裝飾 -->
         <div class="lg:col-span-5 flex items-start justify-between gap-6 reveal">
           <div>
-            <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase mb-3">ABOUT &amp; HERITAGE</p>
-            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-[1.35] mb-6">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="w-7 h-px bg-gold"></span>
+              <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">ABOUT &amp; HERITAGE</p>
+            </div>
+            <h2 class="font-serif text-[28px] sm:text-4xl font-semibold text-navy leading-[1.38] mb-6">
               百年五代傳承<br />以本草為本的生技實踐
             </h2>
             <p class="text-base text-ink-muted leading-[1.9] mb-5">
@@ -223,57 +319,57 @@
             </p>
           </div>
           <div class="hidden sm:flex flex-col items-center pt-2 shrink-0 select-none" aria-hidden="true">
-            <span class="w-px h-12 bg-gold/60 mb-4"></span>
-            <span class="writing-vertical font-serif text-2xl font-medium text-gold-dark tracking-[0.4em]">
+            <span class="w-px h-14 bg-gold/70 mb-4"></span>
+            <span class="writing-vertical font-serif text-2xl font-medium text-gold-dark tracking-[0.42em]">
               醫食同源
             </span>
-            <span class="w-px h-12 bg-gold/60 mt-4"></span>
+            <span class="w-px h-14 bg-gold/70 mt-4"></span>
           </div>
         </div>
 
         <!-- 右側五代傳承時間軸 -->
-        <div class="lg:col-span-7 border-l border-gold/50 pl-7 sm:pl-9 space-y-9 reveal">
+        <div class="lg:col-span-7 ml-2 sm:ml-0 border-l-2 border-gold/50 pl-6 sm:pl-9 space-y-9 sm:space-y-10 reveal">
           <div class="relative">
-            <span class="absolute -left-[34px] sm:-left-[42px] top-1.5 w-3 h-3 rounded-full bg-gold border-2 border-ivory"></span>
+            <span class="absolute -left-[31px] sm:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-gold ring-4 ring-ivory"></span>
             <p class="text-xs font-semibold tracking-widest text-gold-dark mb-1">1908 · 第一代（張東 先生）</p>
-            <h3 class="font-serif text-xl font-semibold text-navy mb-1.5">創立「文苑堂」開啟百年根基</h3>
-            <p class="text-[15px] text-ink-muted leading-[1.8]">
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-navy leading-snug mb-1.5">創立「文苑堂」開啟百年根基</h3>
+            <p class="text-[15px] text-ink-muted leading-[1.85]">
               於台灣雲林斗六創立「文苑堂」中藥店，從事中藥材批發與傳統食品釀造，並引進日本百年酵素工藝，成為台灣早期投入酵素研發與製作的先驅之一。
             </p>
           </div>
 
           <div class="relative">
-            <span class="absolute -left-[34px] sm:-left-[42px] top-1.5 w-3 h-3 rounded-full bg-gold border-2 border-ivory"></span>
+            <span class="absolute -left-[31px] sm:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-gold ring-4 ring-ivory"></span>
             <p class="text-xs font-semibold tracking-widest text-gold-dark mb-1">1958 · 第二代（張文剪 先生）</p>
-            <h3 class="font-serif text-xl font-semibold text-navy mb-1.5">遷址台南・轉型「文苑化學製藥」</h3>
-            <p class="text-[15px] text-ink-muted leading-[1.8]">
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-navy leading-snug mb-1.5">遷址台南・轉型「文苑化學製藥」</h3>
+            <p class="text-[15px] text-ink-muted leading-[1.85]">
               戰後將家族事業遷至台南，正式設立「文苑化學製藥股份有限公司」與「文苑食品廠」，將傳統漢藥經驗系統化，奠定製藥與食品工業融合的深厚基礎。
             </p>
           </div>
 
           <div class="relative">
-            <span class="absolute -left-[34px] sm:-left-[42px] top-1.5 w-3 h-3 rounded-full bg-gold border-2 border-ivory"></span>
+            <span class="absolute -left-[31px] sm:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-gold ring-4 ring-ivory"></span>
             <p class="text-xs font-semibold tracking-widest text-gold-dark mb-1">第三代</p>
-            <h3 class="font-serif text-xl font-semibold text-navy mb-1.5">擴展廠房與多元製程規模</h3>
-            <p class="text-[15px] text-ink-muted leading-[1.8]">
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-navy leading-snug mb-1.5">擴展廠房與多元製程規模</h3>
+            <p class="text-[15px] text-ink-muted leading-[1.85]">
               持續擴展文苑化學製藥、文苑食品廠及台芳食品廠產能，深化發酵熟成與濃縮萃取技術，建立多元劑型生產實力。
             </p>
           </div>
 
           <div class="relative">
-            <span class="absolute -left-[34px] sm:-left-[42px] top-1.5 w-3 h-3 rounded-full bg-gold border-2 border-ivory"></span>
+            <span class="absolute -left-[31px] sm:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-gold ring-4 ring-ivory"></span>
             <p class="text-xs font-semibold tracking-widest text-gold-dark mb-1">第四代（董事長 張展圖）</p>
-            <h3 class="font-serif text-xl font-semibold text-navy mb-1.5">成立「統芳生物科技股份有限公司」</h3>
-            <p class="text-[15px] text-ink-muted leading-[1.8]">
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-navy leading-snug mb-1.5">成立「統芳生物科技股份有限公司」</h3>
+            <p class="text-[15px] text-ink-muted leading-[1.85]">
               創立統芳生物科技與富士康生物科技，全面導入現代化無塵產線、國際食品安全管理系統與自動化設備，開啟專業保健食品與酵素代工新紀元。
             </p>
           </div>
 
           <div class="relative">
-            <span class="absolute -left-[34px] sm:-left-[42px] top-1.5 w-3 h-3 rounded-full bg-navy border-2 border-ivory ring-4 ring-gold/30"></span>
+            <span class="absolute -left-[31px] sm:-left-[43px] top-1.5 w-3 h-3 rounded-full bg-navy ring-4 ring-gold/40"></span>
             <p class="text-xs font-semibold tracking-widest text-gold-dark mb-1">第五代 · 現在</p>
-            <h3 class="font-serif text-xl font-semibold text-navy mb-1.5">佈局全球管理總部・共創國際品牌</h3>
-            <p class="text-[15px] text-ink-muted leading-[1.8]">
+            <h3 class="font-serif text-lg sm:text-xl font-semibold text-navy leading-snug mb-1.5">佈局全球管理總部・共創國際品牌</h3>
+            <p class="text-[15px] text-ink-muted leading-[1.85]">
               於美國芝加哥設立海外全球管理總部，結合百年工藝與國際品管思維，透過 OEM／ODM／OPM 一站式服務，將台灣優質生技製造推向世界舞台。
             </p>
           </div>
@@ -282,124 +378,132 @@
     </section>
 
     <!-- 4. 信任數字與認證獎項 (Trust Metrics & Certifications) -->
-    <section id="certifications" class="w-full bg-navy-gradient text-white py-20 lg:py-28 relative overflow-hidden">
-      <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/70 to-transparent"></div>
-      <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-16 relative z-10">
+    <section id="certifications" class="w-full bg-navy-gradient text-white py-20 sm:py-24 lg:py-32 relative overflow-hidden">
+      <div class="gold-hairline absolute inset-x-0 top-0"></div>
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16 relative z-10">
         <!-- 4 組信任數字（具捲動數字動畫） -->
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-y-8 lg:gap-y-0 lg:divide-x divide-gold/30 border-b border-gold/30 pb-12 mb-14 reveal">
-          <div class="pr-4 lg:px-8 first:lg:pl-0">
-            <p class="font-serif text-4xl sm:text-5xl font-semibold text-gold-light mb-2">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 lg:gap-x-0 lg:gap-y-0 lg:divide-x divide-gold/30 border-b border-gold/30 pb-12 mb-14 reveal">
+          <div class="pr-2 lg:px-8 first:lg:pl-0">
+            <p class="font-serif text-3xl sm:text-5xl font-semibold text-[#F3DFA8] mb-2">
               <span class="count-up" data-target="118" data-suffix="+">118+</span>
             </p>
-            <p class="text-base sm:text-lg font-medium text-white">年・五代傳承</p>
-            <p class="text-sm text-white/70 mt-1">始於 1908 年文苑堂</p>
+            <p class="text-[15px] sm:text-lg font-medium text-white">年・五代傳承</p>
+            <p class="text-xs sm:text-sm text-white/75 mt-1">始於 1908 年文苑堂</p>
           </div>
-          <div class="pl-4 lg:px-8">
-            <p class="font-serif text-4xl sm:text-5xl font-semibold text-gold-light mb-2">12–24</p>
-            <p class="text-base sm:text-lg font-medium text-white">個月陶甕熟成</p>
-            <p class="text-sm text-white/70 mt-1">古法一缸一物單一發酵</p>
+          <div class="pl-2 lg:px-8">
+            <p class="font-serif text-3xl sm:text-5xl font-semibold text-[#F3DFA8] mb-2">12–24</p>
+            <p class="text-[15px] sm:text-lg font-medium text-white">個月陶甕熟成</p>
+            <p class="text-xs sm:text-sm text-white/75 mt-1">古法一缸一物單一發酵</p>
           </div>
-          <div class="pr-4 lg:px-8">
-            <p class="font-serif text-4xl sm:text-5xl font-semibold text-gold-light mb-2">
+          <div class="pr-2 lg:px-8">
+            <p class="font-serif text-3xl sm:text-5xl font-semibold text-[#F3DFA8] mb-2">
               <span class="count-up" data-target="8" data-suffix=" 大">8 大</span>
             </p>
-            <p class="text-base sm:text-lg font-medium text-white">專業生產線</p>
-            <p class="text-sm text-white/70 mt-1">完整固液態與酵素劑型</p>
+            <p class="text-[15px] sm:text-lg font-medium text-white">專業生產線</p>
+            <p class="text-xs sm:text-sm text-white/75 mt-1">完整固液態與酵素劑型</p>
           </div>
-          <div class="pl-4 lg:px-8">
-            <p class="font-serif text-4xl sm:text-5xl font-semibold text-gold-light mb-2">
+          <div class="pl-2 lg:px-8">
+            <p class="font-serif text-3xl sm:text-5xl font-semibold text-[#F3DFA8] mb-2">
               <span class="count-up" data-target="65" data-suffix=" 項">65 項</span>
             </p>
-            <p class="text-base sm:text-lg font-medium text-white">兩岸商標與專利</p>
-            <p class="text-sm text-white/70 mt-1">台灣 62 項・大陸 3 項</p>
+            <p class="text-[15px] sm:text-lg font-medium text-white">兩岸商標與專利</p>
+            <p class="text-xs sm:text-sm text-white/75 mt-1">台灣 62 項・大陸 3 項</p>
           </div>
         </div>
 
         <!-- 認證與榮譽獎項 -->
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
           <div>
-            <p class="text-xs font-semibold tracking-[0.22em] text-gold-light uppercase mb-2">QUALITY &amp; CERTIFICATIONS</p>
-            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white">國際品質認證與榮譽獎項</h2>
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-7 h-px bg-gold-light"></span>
+              <p class="text-xs font-semibold tracking-[0.22em] text-[#F3DFA8] uppercase">QUALITY &amp; CERTIFICATIONS</p>
+            </div>
+            <h2 class="font-serif text-[28px] sm:text-4xl font-semibold text-white leading-snug">國際品質認證與榮譽獎項</h2>
           </div>
-          <p class="text-xs sm:text-sm text-white/70">
+          <p class="text-xs sm:text-sm text-white/75">
             ※ 認證與歷年榮譽係依原站公開資料彙整，實際有效證書歡迎洽詢查閱
           </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
           <!-- 卡片 1：國際食品安全 -->
-          <div class="bg-white/8 backdrop-blur-md border border-gold/40 rounded-xl p-7 card-lift">
+          <div class="glass-navy-card rounded-xl p-7 card-lift">
             <div class="flex items-center gap-3 mb-4">
-              <span class="material-symbols-outlined text-gold-light text-[28px]">verified</span>
-              <span class="text-xs font-semibold tracking-widest text-gold-light uppercase">FOOD SAFETY</span>
+              <span class="material-symbols-outlined text-[#F3DFA8] text-[28px]">verified</span>
+              <span class="text-xs font-semibold tracking-widest text-[#F3DFA8] uppercase">FOOD SAFETY</span>
             </div>
             <h3 class="font-serif text-xl font-semibold text-white mb-3">國際品質與食品安全認證</h3>
-            <ul class="space-y-2 text-sm text-white/85 leading-relaxed">
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>美國食品暨藥物管理局（US-FDA）註冊登記</li>
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>ISO 22000 國際食品安全管理系統驗證</li>
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>ISO 9001 品質管理系統 &amp; HACCP 驗證</li>
+            <ul class="space-y-2.5 text-sm text-white/90 leading-relaxed">
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>美國食品暨藥物管理局（US-FDA）註冊登記</li>
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>ISO 22000 國際食品安全管理系統驗證</li>
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>ISO 9001 品質管理系統 &amp; HACCP 驗證</li>
             </ul>
           </div>
 
           <!-- 卡片 2：專項規範 -->
-          <div class="bg-white/8 backdrop-blur-md border border-gold/40 rounded-xl p-7 card-lift">
+          <div class="glass-navy-card rounded-xl p-7 card-lift">
             <div class="flex items-center gap-3 mb-4">
-              <span class="material-symbols-outlined text-gold-light text-[28px]">science</span>
-              <span class="text-xs font-semibold tracking-widest text-gold-light uppercase">STANDARDS</span>
+              <span class="material-symbols-outlined text-[#F3DFA8] text-[28px]">science</span>
+              <span class="text-xs font-semibold tracking-widest text-[#F3DFA8] uppercase">STANDARDS</span>
             </div>
             <h3 class="font-serif text-xl font-semibold text-white mb-3">製程規範與多元專項驗證</h3>
-            <ul class="space-y-2 text-sm text-white/85 leading-relaxed">
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>台灣優良食品 GMP／GHP 規範（曾獲全國第一家 GMP 錠片類認證工廠）</li>
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>HALAL 清真認證（拓展國際清真市場）</li>
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>有機農產品驗證與嚴謹原料溯源檢驗</li>
+            <ul class="space-y-2.5 text-sm text-white/90 leading-relaxed">
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>台灣優良食品 GMP／GHP 規範（曾獲全國第一家 GMP 錠片類認證工廠）</li>
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>HALAL 清真認證（拓展國際清真市場）</li>
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>有機農產品驗證與嚴謹原料溯源檢驗</li>
             </ul>
           </div>
 
           <!-- 卡片 3：歷年榮譽 -->
-          <div class="bg-white/8 backdrop-blur-md border border-gold/40 rounded-xl p-7 card-lift">
+          <div class="glass-navy-card rounded-xl p-7 card-lift">
             <div class="flex items-center gap-3 mb-4">
-              <span class="material-symbols-outlined text-gold-light text-[28px]">workspace_premium</span>
-              <span class="text-xs font-semibold tracking-widest text-gold-light uppercase">AWARDS &amp; IP</span>
+              <span class="material-symbols-outlined text-[#F3DFA8] text-[28px]">workspace_premium</span>
+              <span class="text-xs font-semibold tracking-widest text-[#F3DFA8] uppercase">AWARDS &amp; IP</span>
             </div>
             <h3 class="font-serif text-xl font-semibold text-white mb-3">歷年榮譽獎項與研發肯定</h3>
-            <ul class="space-y-2 text-sm text-white/85 leading-relaxed">
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>國家品質金像獎、台灣第一品牌獎、台灣商品金牌獎</li>
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>台灣創新技術金牌獎（清暢酵素系列）</li>
-              <li class="flex items-start gap-2"><span class="text-gold-light">·</span>臺南市地方型 SBIR 創新研發績優企業、消保協會金商獎</li>
+            <ul class="space-y-2.5 text-sm text-white/90 leading-relaxed">
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>國家品質金像獎、台灣第一品牌獎、台灣商品金牌獎</li>
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>台灣創新技術金牌獎（清暢酵素系列）</li>
+              <li class="flex items-start gap-2"><span class="text-[#F3DFA8]">·</span>臺南市地方型 SBIR 創新研發績優企業、消保協會金商獎</li>
             </ul>
           </div>
         </div>
       </div>
-      <div class="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-gold/70 to-transparent"></div>
+      <div class="gold-hairline absolute inset-x-0 bottom-0"></div>
     </section>
 
     <!-- 5. 產品系列 (Product Series - Editorial Zig-Zag, No Prices) -->
-    <section id="products" class="w-full max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-20 lg:py-28">
-      <div class="max-w-2xl mb-16 reveal">
-        <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase mb-3">PRODUCT SERIES</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy mb-4">三大核心產品系列</h2>
-        <p class="text-base text-ink-muted leading-[1.85]">
+    <section id="products" class="w-full max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16 py-20 sm:py-24 lg:py-32">
+      <div class="max-w-2xl mb-14 sm:mb-16 reveal">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-7 h-px bg-gold"></span>
+          <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">PRODUCT SERIES</p>
+        </div>
+        <h2 class="font-serif text-[28px] sm:text-4xl font-semibold text-navy leading-snug mb-4">三大核心產品系列</h2>
+        <p class="text-[15px] sm:text-base text-ink-muted leading-[1.85]">
           嚴選天然植萃與古法熟成精華，結合現代化精密劑型工藝，滿足企業客製禮盒、日常滋補與多元保健通路需求。（本網站僅提供品牌與產品系列介紹，合作詳情歡迎洽詢）
         </p>
       </div>
 
-      <div class="space-y-20 lg:space-y-24">
+      <div class="space-y-16 sm:space-y-20 lg:space-y-28">
         <!-- 01 典藏禮盒系列 -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-center reveal">
           <div class="lg:col-span-7">
-            <div class="overflow-hidden rounded-xl border border-gold/45 bg-white p-2 shadow-sm card-lift">
-              <img
-                src="assets/img/photo2.jpg"
-                alt="統芳典藏禮盒系列"
-                loading="lazy"
-                class="w-full h-72 sm:h-80 lg:h-[380px] object-cover rounded-lg"
-              />
+            <div class="luxury-card overflow-hidden rounded-xl p-2.5 card-lift">
+              <div class="overflow-hidden rounded-lg">
+                <img
+                  src="assets/img/photo2.jpg"
+                  alt="統芳典藏禮盒系列"
+                  loading="lazy"
+                  class="product-img-zoom w-full h-60 sm:h-80 lg:h-[390px] object-cover"
+                />
+              </div>
             </div>
           </div>
           <div class="lg:col-span-5">
             <span class="font-serif text-4xl font-semibold text-gold block mb-2">01</span>
             <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-navy mb-4">典藏禮盒系列</h3>
-            <p class="text-base text-ink-muted leading-[1.9] mb-6">
+            <p class="text-[15px] sm:text-base text-ink-muted leading-[1.9] mb-6">
               融合東方節慶人文美學與簡約奢華包裝工藝，涵蓋滋補養生飲品禮盒（如玫瑰四物飲、蜜人蔘飲、燕窩飲等）與精選酵素典藏禮盒，專為企業商務贈禮、貴賓致意與高端通路量身打造。
             </p>
             <div class="flex flex-wrap gap-2.5">
@@ -411,11 +515,11 @@
         </div>
 
         <!-- 02 古法酵素系列 (Zig-Zag) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-center reveal">
           <div class="lg:col-span-5 order-2 lg:order-1">
             <span class="font-serif text-4xl font-semibold text-gold block mb-2">02</span>
             <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-navy mb-4">古法酵素系列</h3>
-            <p class="text-base text-ink-muted leading-[1.9] mb-6">
+            <p class="text-[15px] sm:text-base text-ink-muted leading-[1.9] mb-6">
               堅持傳統「陶甕單一發酵（一缸一物）」工藝，歷時 12 至 24 個月以上自然熟成，無添加防腐劑與品質穩定劑，並結合現代專利菌種二次熟成技術，推出溫潤順口的酵素液、酵素粉與酵素錠系列，深獲市場肯定。
             </p>
             <div class="flex flex-wrap gap-2.5">
@@ -425,33 +529,37 @@
             </div>
           </div>
           <div class="lg:col-span-7 order-1 lg:order-2">
-            <div class="overflow-hidden rounded-xl border border-gold/45 bg-white p-2 shadow-sm card-lift">
-              <img
-                src="assets/img/photo3.jpg"
-                alt="統芳古法陶甕酵素系列"
-                loading="lazy"
-                class="w-full h-72 sm:h-80 lg:h-[380px] object-cover rounded-lg"
-              />
+            <div class="luxury-card overflow-hidden rounded-xl p-2.5 card-lift">
+              <div class="overflow-hidden rounded-lg">
+                <img
+                  src="assets/img/photo3.jpg"
+                  alt="統芳古法陶甕酵素系列"
+                  loading="lazy"
+                  class="product-img-zoom w-full h-60 sm:h-80 lg:h-[390px] object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
 
         <!-- 03 機能保健系列 -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-center reveal">
           <div class="lg:col-span-7">
-            <div class="overflow-hidden rounded-xl border border-gold/45 bg-white p-2 shadow-sm card-lift">
-              <img
-                src="assets/img/photo4.jpg"
-                alt="統芳機能保健系列"
-                loading="lazy"
-                class="w-full h-72 sm:h-80 lg:h-[380px] object-cover rounded-lg"
-              />
+            <div class="luxury-card overflow-hidden rounded-xl p-2.5 card-lift">
+              <div class="overflow-hidden rounded-lg">
+                <img
+                  src="assets/img/photo4.jpg"
+                  alt="統芳機能保健系列"
+                  loading="lazy"
+                  class="product-img-zoom w-full h-60 sm:h-80 lg:h-[390px] object-cover"
+                />
+              </div>
             </div>
           </div>
           <div class="lg:col-span-5">
             <span class="font-serif text-4xl font-semibold text-gold block mb-2">03</span>
             <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-navy mb-4">機能保健系列</h3>
-            <p class="text-base text-ink-muted leading-[1.9] mb-6">
+            <p class="text-[15px] sm:text-base text-ink-muted leading-[1.9] mb-6">
               針對現代生活節奏與日常營養補給需求，涵蓋益生菌、水解膠原蛋白胜肽、金盞草葉黃素、漢方濃縮萃取及多元維生素配方，以嚴格品管與穩定劑型技術，打造安心純淨的日常保健選擇。
             </p>
             <div class="flex flex-wrap gap-2.5">
@@ -465,19 +573,22 @@
     </section>
 
     <!-- 6. OEM／ODM／OPM 代工服務與流程 (B2B Services & Process) -->
-    <section id="services" class="w-full bg-ivory-warm border-y border-gold/35 py-20 lg:py-28">
-      <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-16">
+    <section id="services" class="w-full bg-ivory-warm border-y border-gold/40 py-20 sm:py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16">
         <div class="max-w-2xl mb-14 reveal">
-          <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase mb-3">B2B SERVICES &amp; PROCESS</p>
-          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy mb-4">OEM／ODM／OPM 一站式代工服務</h2>
-          <p class="text-base text-ink-muted leading-[1.85]">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-7 h-px bg-gold"></span>
+            <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">B2B SERVICES &amp; PROCESS</p>
+          </div>
+          <h2 class="font-serif text-[28px] sm:text-4xl font-semibold text-navy leading-snug mb-4">OEM／ODM／OPM 一站式代工服務</h2>
+          <p class="text-[15px] sm:text-base text-ink-muted leading-[1.85]">
             從原料嚴選、配方研發、法規標示檢視、包裝設計到無塵產線量產，並支援兩岸進口報檢報關諮詢，提供高彈性且值得信賴的完整製造後盾。
           </p>
         </div>
 
         <!-- 3 張毛玻璃代工服務卡 -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14 reveal">
-          <div class="bg-white/85 backdrop-blur-md border border-gold/45 rounded-xl p-8 card-lift">
+          <div class="luxury-card rounded-xl p-7 sm:p-8 card-lift">
             <span class="text-xs font-semibold tracking-widest text-gold-dark uppercase block mb-2">委託製造</span>
             <h3 class="font-serif text-2xl font-semibold text-navy mb-3">OEM 專業貼牌代工</h3>
             <p class="text-[15px] text-ink-muted leading-[1.85]">
@@ -485,7 +596,7 @@
             </p>
           </div>
 
-          <div class="bg-white/85 backdrop-blur-md border border-gold/45 rounded-xl p-8 card-lift">
+          <div class="luxury-card rounded-xl p-7 sm:p-8 card-lift">
             <span class="text-xs font-semibold tracking-widest text-gold-dark uppercase block mb-2">設計製造</span>
             <h3 class="font-serif text-2xl font-semibold text-navy mb-3">ODM 配方研發設計</h3>
             <p class="text-[15px] text-ink-muted leading-[1.85]">
@@ -493,7 +604,7 @@
             </p>
           </div>
 
-          <div class="bg-white/85 backdrop-blur-md border border-gold/45 rounded-xl p-8 card-lift">
+          <div class="luxury-card rounded-xl p-7 sm:p-8 card-lift">
             <span class="text-xs font-semibold tracking-widest text-gold-dark uppercase block mb-2">產品製造計畫</span>
             <h3 class="font-serif text-2xl font-semibold text-navy mb-3">OPM 品牌全案整合</h3>
             <p class="text-[15px] text-ink-muted leading-[1.85]">
@@ -503,34 +614,34 @@
         </div>
 
         <!-- 5 步驟合作流程 -->
-        <div class="bg-white/90 backdrop-blur-md border border-gold/45 rounded-xl p-8 lg:p-10 reveal">
+        <div class="luxury-card rounded-xl p-7 sm:p-8 lg:p-10 reveal">
           <div class="flex items-center gap-3 mb-8">
             <span class="w-8 h-px bg-gold"></span>
             <p class="text-xs font-semibold tracking-[0.2em] text-gold-dark uppercase">合作流程 · 5 STEPS</p>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-7">
-            <div class="relative lg:pr-4">
-              <span class="font-serif text-2xl font-semibold text-gold block mb-2">01</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-7">
+            <div class="relative lg:pr-4 pb-5 sm:pb-0 border-b sm:border-b-0 border-gold/25">
+              <span class="font-serif text-2xl font-semibold text-gold block mb-1.5">01</span>
               <h4 class="text-base font-semibold text-navy mb-1.5">商務洽詢</h4>
               <p class="text-sm text-ink-muted leading-relaxed">深入了解品牌定位、目標客群、劑型與預算需求</p>
             </div>
-            <div class="relative lg:pr-4">
-              <span class="font-serif text-2xl font-semibold text-gold block mb-2">02</span>
+            <div class="relative lg:pr-4 pb-5 sm:pb-0 border-b sm:border-b-0 border-gold/25">
+              <span class="font-serif text-2xl font-semibold text-gold block mb-1.5">02</span>
               <h4 class="text-base font-semibold text-navy mb-1.5">研發打樣</h4>
               <p class="text-sm text-ink-muted leading-relaxed">專業配方調配、風味微調與實品打樣確認</p>
             </div>
-            <div class="relative lg:pr-4">
-              <span class="font-serif text-2xl font-semibold text-gold block mb-2">03</span>
+            <div class="relative lg:pr-4 pb-5 sm:pb-0 border-b sm:border-b-0 border-gold/25">
+              <span class="font-serif text-2xl font-semibold text-gold block mb-1.5">03</span>
               <h4 class="text-base font-semibold text-navy mb-1.5">檢驗法規</h4>
               <p class="text-sm text-ink-muted leading-relaxed">原料溯源、安全性測試與法規標示合規審查</p>
             </div>
-            <div class="relative lg:pr-4">
-              <span class="font-serif text-2xl font-semibold text-gold block mb-2">04</span>
+            <div class="relative lg:pr-4 pb-5 sm:pb-0 border-b sm:border-b-0 border-gold/25">
+              <span class="font-serif text-2xl font-semibold text-gold block mb-1.5">04</span>
               <h4 class="text-base font-semibold text-navy mb-1.5">產線量產</h4>
               <p class="text-sm text-ink-muted leading-relaxed">自動化無塵室精密製造與多道品質管制檢驗</p>
             </div>
             <div class="relative">
-              <span class="font-serif text-2xl font-semibold text-gold block mb-2">05</span>
+              <span class="font-serif text-2xl font-semibold text-gold block mb-1.5">05</span>
               <h4 class="text-base font-semibold text-navy mb-1.5">安心交付</h4>
               <p class="text-sm text-ink-muted leading-relaxed">成品檢驗放行、完整包裝與準時物流出貨</p>
             </div>
@@ -540,59 +651,62 @@
     </section>
 
     <!-- 7. 八大專業生產線 (8 Production Lines) -->
-    <section id="lines" class="w-full max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-20 lg:py-28">
+    <section id="lines" class="w-full max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16 py-20 sm:py-24 lg:py-32">
       <div class="max-w-2xl mb-14 reveal">
-        <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase mb-3">PRODUCTION LINES</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy mb-4">八大專業生產線</h2>
-        <p class="text-base text-ink-muted leading-[1.85]">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-7 h-px bg-gold"></span>
+          <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">PRODUCTION LINES</p>
+        </div>
+        <h2 class="font-serif text-[28px] sm:text-4xl font-semibold text-navy leading-snug mb-4">八大專業生產線</h2>
+        <p class="text-[15px] sm:text-base text-ink-muted leading-[1.85]">
           廠區配置完整自動化與半自動化精密設備，全面涵蓋膠囊、粉劑、錠劑、液態、泡殼包裝與古法酵素全系列劑型。
         </p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">medication</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">膠囊</h3>
           <p class="text-sm text-ink-muted leading-relaxed">軟硬膠囊及葷／素食膠囊充填，採用無油空壓設備確保純淨衛生。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">grain</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">粉劑</h3>
           <p class="text-sm text-ink-muted leading-relaxed">流動層噴霧乾燥造粒、鋁箔條包、三面背封與罐裝自動分包。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">adjust</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">錠劑</h3>
           <p class="text-sm text-ink-muted leading-relaxed">高速微電腦雙層打錠機，支援膜衣錠、口嚼錠與多樣客製造型。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">water_drop</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">液態</h3>
           <p class="text-sm text-ink-muted leading-relaxed">玻璃瓶與罐裝充填、漢方萃取、旋壓蓋高溫殺菌與封蓋一條龍。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">grid_view</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">PTP片</h3>
           <p class="text-sm text-ink-muted leading-relaxed">提供 PVC、高密度 PVDC 及 Alu-Alu 全阻絕不透明鋁箔泡殼包裝。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">biotech</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">酵素粉</h3>
           <p class="text-sm text-ink-muted leading-relaxed">低溫乾燥工藝將熟成酵素原液精製成粉，完整保留植化素精華。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">science</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">酵素液</h3>
           <p class="text-sm text-ink-muted leading-relaxed">12–24 個月陶甕單一熟成原液，高潔淨度自動化充填與封瓶。</p>
         </div>
 
-        <div class="bg-white/90 border border-gold/40 rounded-xl p-6 card-lift">
+        <div class="luxury-card rounded-xl p-6 card-lift">
           <span class="material-symbols-outlined text-navy text-[30px] mb-4 block">verified</span>
           <h3 class="font-serif text-xl font-semibold text-navy mb-2">酵素錠</h3>
           <p class="text-sm text-ink-muted leading-relaxed">高濃縮發酵精華造粒壓製成型，質地細緻、方便日常隨身攜帶。</p>
@@ -601,14 +715,14 @@
     </section>
 
     <!-- 8. 商務洽詢表單 (Inquiry Form -> Google Apps Script -> Gmail) -->
-    <section id="inquiry" class="w-full bg-navy-gradient py-20 lg:py-28 relative">
-      <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/70 to-transparent"></div>
-      <div class="max-w-4xl mx-auto px-5 sm:px-8 md:px-12 reveal">
-        <div class="bg-ivory/97 backdrop-blur-md border border-gold/60 rounded-2xl p-7 sm:p-10 md:p-12 shadow-2xl">
-          <div class="text-center mb-10">
+    <section id="inquiry" class="w-full bg-navy-gradient py-20 sm:py-24 lg:py-32 relative">
+      <div class="gold-hairline absolute inset-x-0 top-0"></div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-8 md:px-12 reveal">
+        <div class="inquiry-card rounded-2xl p-6 sm:p-10 md:p-12">
+          <div class="text-center mb-9 sm:mb-10">
             <p class="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase mb-2">BUSINESS INQUIRY</p>
-            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy mb-3">商務洽詢</h2>
-            <p class="text-sm sm:text-base text-ink-muted">
+            <h2 class="font-serif text-[28px] sm:text-4xl font-semibold text-navy mb-3">商務洽詢</h2>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
               無論是 OEM／ODM／OPM 代工開發或產品合作，歡迎留下資訊，專案顧問將於工作日儘速與您聯繫。
             </p>
           </div>
@@ -632,7 +746,7 @@
                   required
                   maxlength="60"
                   placeholder="請輸入您的姓名"
-                  class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
+                  class="w-full min-h-[48px] bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
                 />
                 <p class="field-error hidden text-xs text-brandred mt-1" data-error-for="name"></p>
               </div>
@@ -647,7 +761,7 @@
                   type="text"
                   maxlength="100"
                   placeholder="請輸入公司或品牌名稱（選填）"
-                  class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
+                  class="w-full min-h-[48px] bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
                 />
               </div>
             </div>
@@ -664,7 +778,7 @@
                   required
                   maxlength="30"
                   placeholder="例如：0912-345-678 或 (06)232-2699"
-                  class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
+                  class="w-full min-h-[48px] bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
                 />
                 <p class="field-error hidden text-xs text-brandred mt-1" data-error-for="phone"></p>
               </div>
@@ -680,7 +794,7 @@
                   required
                   maxlength="120"
                   placeholder="example@company.com"
-                  class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
+                  class="w-full min-h-[48px] bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
                 />
                 <p class="field-error hidden text-xs text-brandred mt-1" data-error-for="email"></p>
               </div>
@@ -694,7 +808,7 @@
                 <select
                   id="serviceType"
                   name="serviceType"
-                  class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink focus:border-navy focus:ring-1 focus:ring-navy"
+                  class="w-full min-h-[48px] bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink focus:border-navy focus:ring-1 focus:ring-navy"
                 >
                   <option value="OEM 專業代工">OEM 專業代工</option>
                   <option value="ODM 配方研發">ODM 配方研發</option>
@@ -714,7 +828,7 @@
                   type="text"
                   maxlength="80"
                   placeholder="例如：3,000 盒 / 瓶（選填）"
-                  class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
+                  class="w-full min-h-[48px] bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
                 />
               </div>
             </div>
@@ -730,20 +844,20 @@
                 required
                 maxlength="2000"
                 placeholder="請簡述您的產品想法、預計劑型或洽詢事項"
-                class="w-full bg-white border border-gold/55 rounded-lg px-4 py-3 text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
+                class="w-full bg-white border border-gold/60 rounded-lg px-4 py-3 text-base sm:text-[15px] text-ink placeholder:text-ink-muted/50 focus:border-navy focus:ring-1 focus:ring-navy"
               ></textarea>
               <p class="field-error hidden text-xs text-brandred mt-1" data-error-for="message"></p>
             </div>
 
             <!-- 個資聲明與送出按鈕 -->
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-3 border-t border-gold/30">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-gold/30">
               <p class="text-xs text-ink-muted leading-relaxed">
                 個資保護聲明：您填寫之個人資料僅用於回覆本次商務洽詢，絕不另作他用。
               </p>
               <button
                 id="submit-btn"
                 type="submit"
-                class="inline-flex items-center justify-center min-h-[48px] px-9 bg-brandred hover:bg-brandred-hover disabled:bg-ink-muted/50 disabled:cursor-not-allowed text-white text-[15px] font-semibold tracking-wider rounded-lg transition-all duration-200 active:scale-95 shrink-0"
+                class="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] px-9 bg-brandred hover:bg-brandred-hover disabled:bg-ink-muted/50 disabled:cursor-not-allowed text-white text-[15px] font-semibold tracking-wider rounded-lg transition-all duration-200 active:scale-95 shrink-0 shadow-md"
               >
                 <span id="submit-btn-text">送出洽詢</span>
               </button>
@@ -758,8 +872,8 @@
   </main>
 
   <!-- 9. 頁尾 (Footer) -->
-  <footer class="w-full bg-navy-dark text-white border-t border-gold/55">
-    <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-16 py-12 flex flex-col md:flex-row justify-between items-start gap-8">
+  <footer class="w-full bg-navy-dark text-white border-t border-gold/60">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 md:px-12 lg:px-16 py-12 sm:py-14 flex flex-col md:flex-row justify-between items-start gap-8">
       <div class="space-y-4 max-w-xl">
         <!-- 原檔 LOGO 置於溫潤米白高雅底框，確保原色清晰且不改色、不變形 -->
         <div class="inline-flex items-center bg-ivory px-4 py-2 rounded-lg border border-gold/50">
@@ -769,27 +883,27 @@
             class="h-8 sm:h-9 w-auto object-contain"
           />
         </div>
-        <div class="space-y-1.5 text-sm text-white/85 leading-relaxed">
+        <div class="space-y-1.5 text-sm text-white/90 leading-relaxed">
           <p class="font-medium text-white">統芳生物科技股份有限公司 TOP GREATS BIOTECH CO.,LTD</p>
           <p>地址：710台南市永康區中正路279巷2弄53號</p>
-          <p>
-            電話：<a href="tel:062322699" class="hover:text-gold-light transition-colors">(06)232-2699</a>
-            <span class="mx-2 text-gold/60">|</span>
-            Email：<a href="mailto:smfaliea@gmail.com" class="hover:text-gold-light transition-colors">smfaliea@gmail.com</a>
+          <p class="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span>電話：<a href="tel:062322699" class="hover:text-[#F3DFA8] transition-colors">(06)232-2699</a></span>
+            <span class="text-gold/60">|</span>
+            <span>Email：<a href="mailto:smfaliea@gmail.com" class="hover:text-[#F3DFA8] transition-colors">smfaliea@gmail.com</a></span>
           </p>
         </div>
       </div>
 
       <div class="flex flex-col md:items-end justify-between gap-6">
-        <nav aria-label="頁尾導覽" class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/80">
-          <a href="#about" class="hover:text-gold-light transition-colors">關於統芳</a>
-          <a href="#certifications" class="hover:text-gold-light transition-colors">品質認證</a>
-          <a href="#products" class="hover:text-gold-light transition-colors">產品系列</a>
-          <a href="#services" class="hover:text-gold-light transition-colors">代工服務</a>
-          <a href="#lines" class="hover:text-gold-light transition-colors">專業產線</a>
-          <a href="#inquiry" class="hover:text-gold-light transition-colors">立即洽詢</a>
+        <nav aria-label="頁尾導覽" class="flex flex-wrap gap-x-6 gap-y-2.5 text-sm text-white/80">
+          <a href="#about" class="hover:text-[#F3DFA8] transition-colors py-1">關於統芳</a>
+          <a href="#certifications" class="hover:text-[#F3DFA8] transition-colors py-1">品質認證</a>
+          <a href="#products" class="hover:text-[#F3DFA8] transition-colors py-1">產品系列</a>
+          <a href="#services" class="hover:text-[#F3DFA8] transition-colors py-1">代工服務</a>
+          <a href="#lines" class="hover:text-[#F3DFA8] transition-colors py-1">專業產線</a>
+          <a href="#inquiry" class="hover:text-[#F3DFA8] transition-colors py-1">立即洽詢</a>
         </nav>
-        <p class="text-xs text-white/55">
+        <p class="text-xs text-white/60">
           © <span id="current-year"></span> 統芳生物科技股份有限公司 TOP GREATS BIOTECH CO.,LTD. All Rights Reserved.
         </p>
       </div>
@@ -809,59 +923,72 @@
     // 手機版漢堡選單切換
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+    function setMobileMenuOpen(open) {
+      mobileMenu.classList.toggle('hidden', !open);
+      mobileBtn.setAttribute('aria-expanded', String(open));
+      mobileBtn.setAttribute('aria-label', open ? '關閉導覽選單' : '開啟導覽選單');
+      if (mobileMenuIcon) {
+        mobileMenuIcon.textContent = open ? 'close' : 'menu';
+      }
+    }
     mobileBtn.addEventListener('click', () => {
-      const isHidden = mobileMenu.classList.toggle('hidden');
-      mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+      const willOpen = mobileMenu.classList.contains('hidden');
+      setMobileMenuOpen(willOpen);
     });
     document.querySelectorAll('.mobile-nav-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-        mobileBtn.setAttribute('aria-expanded', 'false');
-      });
+      link.addEventListener('click', () => setMobileMenuOpen(false));
     });
 
-    // 捲動淡入 + 數字滾動動畫（節制使用，僅觸發一次）
+    // 捲動淡入 + 數字滾動動畫（節制使用，尊重「減少動態效果」偏好）
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const revealEls = document.querySelectorAll('.reveal');
-    const revealObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-    revealEls.forEach((el) => revealObserver.observe(el));
+    if (prefersReducedMotion) {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    } else {
+      const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      revealEls.forEach((el) => revealObserver.observe(el));
+    }
 
     const countEls = document.querySelectorAll('.count-up');
-    const countObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const el = entry.target;
-          const target = parseInt(el.dataset.target, 10);
-          const suffix = el.dataset.suffix || '';
-          const duration = 900;
-          const startTime = performance.now();
-          const step = (now) => {
-            const progress = Math.min((now - startTime) / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            el.textContent = Math.round(eased * target) + suffix;
-            if (progress < 1) {
-              requestAnimationFrame(step);
-            } else {
-              el.textContent = target + suffix;
-            }
-          };
-          requestAnimationFrame(step);
-          observer.unobserve(el);
-        });
-      },
-      { threshold: 0.4 }
-    );
-    countEls.forEach((el) => countObserver.observe(el));
+    if (!prefersReducedMotion) {
+      const countObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.dataset.target, 10);
+            const suffix = el.dataset.suffix || '';
+            const duration = 900;
+            const startTime = performance.now();
+            const step = (now) => {
+              const progress = Math.min((now - startTime) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = Math.round(eased * target) + suffix;
+              if (progress < 1) {
+                requestAnimationFrame(step);
+              } else {
+                el.textContent = target + suffix;
+              }
+            };
+            requestAnimationFrame(step);
+            observer.unobserve(el);
+          });
+        },
+        { threshold: 0.35 }
+      );
+      countEls.forEach((el) => countObserver.observe(el));
+    }
 
     // =========================================================================
     // 洽詢表單前端驗證與 Google Apps Script 串接
